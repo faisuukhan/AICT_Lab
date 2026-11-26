@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab Task 01 - Student Information</title>
+</head>
+<body>
+    <h1>Student Information</h1>
+    <div id="student-details"></div>
+
+    <script>
+        var studentName = "Ali Ahmed";
+        var rollNumber = "251042";
+        var department = "Computer Science";
+        var semester = "1st Semester";
+
+        document.getElementById("student-details").innerHTML =
+            "<h2>Academic Profile</h2>" +
+            "<p><strong>Name:</strong> " + studentName + "</p>" +
+            "<p><strong>Roll Number:</strong> " + rollNumber + "</p>" +
+            "<p><strong>Department:</strong> " + department + "</p>" +
+            "<p><strong>Semester:</strong> " + semester + "</p>";
+    </script>
+</body>
+</html>
